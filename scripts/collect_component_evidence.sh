@@ -32,14 +32,16 @@ docker run --rm -e SYFT_CHECK_FOR_APP_UPDATE=false \
     -o cyclonedx-json > "$out/image.cdx.json"
 
 # Use one vulnerability database snapshot for both scans.
-mkdir "$temp/cache"
-docker run --rm -v "$temp/cache:/cache" "$trivy" --cache-dir /cache \
-    image --download-db-only
-docker run --rm -v "$temp/cache:/cache" "$trivy" --cache-dir /cache \
+cache=${TRIVY_CACHE_DIR:-"$temp/cache"}
+mkdir -p "$cache"
+cache=$(cd "$cache" && pwd)
+docker run --rm -v "$cache:/cache" "$trivy" --cache-dir /cache \
+    image --timeout 12m --no-progress --download-db-only
+docker run --rm -v "$cache:/cache" "$trivy" --cache-dir /cache \
     --version > "$out/trivy-version.txt"
-docker run --rm -v "$temp:/input:ro" -v "$temp/cache:/cache" "$trivy" \
-    --cache-dir /cache fs --skip-db-update --skip-version-check --scanners vuln \
+docker run --rm -v "$temp:/input:ro" -v "$cache:/cache" "$trivy" \
+    --cache-dir /cache fs --timeout 5m --skip-db-update --skip-version-check --scanners vuln \
     --format json /input/sca > "$out/sca.json"
-docker run --rm -v "$temp:/input:ro" -v "$temp/cache:/cache" "$trivy" \
-    --cache-dir /cache image --skip-db-update --skip-version-check --scanners vuln \
+docker run --rm -v "$temp:/input:ro" -v "$cache:/cache" "$trivy" \
+    --cache-dir /cache image --timeout 5m --skip-db-update --skip-version-check --scanners vuln \
     --input /input/image.tar --format json > "$out/image-scan.json"
