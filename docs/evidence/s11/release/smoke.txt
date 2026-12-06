@@ -1,0 +1,27 @@
+GET /health 200
+POST /quotes 201
+GET /quotes/10004514-1b66-4123-b795-581a7ee8e7c0/versions 200
+PUT /quotes/10004514-1b66-4123-b795-581a7ee8e7c0/versions/08c1dd85-ef3b-47b0-a0f1-3b0654dfcdd1 200
+POST /quotes/10004514-1b66-4123-b795-581a7ee8e7c0/versions/08c1dd85-ef3b-47b0-a0f1-3b0654dfcdd1/finalize 200
+POST /quotes/10004514-1b66-4123-b795-581a7ee8e7c0/versions/08c1dd85-ef3b-47b0-a0f1-3b0654dfcdd1/send 200
+GET /quotes/10004514-1b66-4123-b795-581a7ee8e7c0/versions/08c1dd85-ef3b-47b0-a0f1-3b0654dfcdd1 404
+GET /quotes/10004514-1b66-4123-b795-581a7ee8e7c0/versions/08c1dd85-ef3b-47b0-a0f1-3b0654dfcdd1 404
+GET /quotes/10004514-1b66-4123-b795-581a7ee8e7c0/versions/08c1dd85-ef3b-47b0-a0f1-3b0654dfcdd1 200
+POST /quotes/10004514-1b66-4123-b795-581a7ee8e7c0/versions/08c1dd85-ef3b-47b0-a0f1-3b0654dfcdd1/decision 200
+POST /quotes/10004514-1b66-4123-b795-581a7ee8e7c0/versions/08c1dd85-ef3b-47b0-a0f1-3b0654dfcdd1/decision 409
+GET /quotes/10004514-1b66-4123-b795-581a7ee8e7c0/versions/08c1dd85-ef3b-47b0-a0f1-3b0654dfcdd1/history 200
+POST /quotes 201
+GET /quotes/a3b0d90a-896d-43a7-91e5-15f45212408b/versions 200
+PUT /quotes/a3b0d90a-896d-43a7-91e5-15f45212408b/versions/bf4c6593-de1c-47ee-98c1-216b8caf9344 200
+POST /quotes/a3b0d90a-896d-43a7-91e5-15f45212408b/versions/bf4c6593-de1c-47ee-98c1-216b8caf9344/finalize 200
+POST /quotes/a3b0d90a-896d-43a7-91e5-15f45212408b/versions/bf4c6593-de1c-47ee-98c1-216b8caf9344/send 409
+POST /quotes/a3b0d90a-896d-43a7-91e5-15f45212408b/versions/bf4c6593-de1c-47ee-98c1-216b8caf9344/approval 200
+POST /quotes/a3b0d90a-896d-43a7-91e5-15f45212408b/versions/bf4c6593-de1c-47ee-98c1-216b8caf9344/send 200
+GET /quotes/a3b0d90a-896d-43a7-91e5-15f45212408b/versions/bf4c6593-de1c-47ee-98c1-216b8caf9344 404
+GET /quotes/a3b0d90a-896d-43a7-91e5-15f45212408b/versions/bf4c6593-de1c-47ee-98c1-216b8caf9344 404
+GET /quotes/a3b0d90a-896d-43a7-91e5-15f45212408b/versions/bf4c6593-de1c-47ee-98c1-216b8caf9344 200
+POST /quotes/a3b0d90a-896d-43a7-91e5-15f45212408b/versions/bf4c6593-de1c-47ee-98c1-216b8caf9344/decision 200
+POST /quotes/a3b0d90a-896d-43a7-91e5-15f45212408b/versions/bf4c6593-de1c-47ee-98c1-216b8caf9344/decision 409
+GET /quotes/a3b0d90a-896d-43a7-91e5-15f45212408b/versions/bf4c6593-de1c-47ee-98c1-216b8caf9344/history 200
+POST /quotes/a3b0d90a-896d-43a7-91e5-15f45212408b/versions 201
+Both HTTP scenarios passed; duplicate decisions and foreign access rejected.

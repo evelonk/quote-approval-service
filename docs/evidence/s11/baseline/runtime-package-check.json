@@ -1,0 +1,46 @@
+{
+  "python_packages": [
+    "annotated-doc",
+    "annotated-types",
+    "anyio",
+    "argon2-cffi",
+    "argon2-cffi-bindings",
+    "certifi",
+    "cffi",
+    "click",
+    "fastapi",
+    "greenlet",
+    "h11",
+    "httpcore",
+    "httpx",
+    "idna",
+    "iniconfig",
+    "opentelemetry-api",
+    "packaging",
+    "pip",
+    "pluggy",
+    "psycopg",
+    "psycopg-binary",
+    "pwdlib",
+    "pycparser",
+    "pydantic",
+    "pydantic_core",
+    "pygments",
+    "pytest",
+    "sqlalchemy",
+    "starlette",
+    "typing-inspection",
+    "typing_extensions",
+    "uvicorn"
+  ],
+  "test_only_packages": [
+    "httpx",
+    "iniconfig",
+    "pluggy",
+    "pytest"
+  ],
+  "test_files": [
+    "/app/tests",
+    "/app/pytest.ini"
+  ]
+}

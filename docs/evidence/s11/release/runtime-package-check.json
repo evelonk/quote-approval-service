@@ -1,0 +1,30 @@
+{
+  "python_packages": [
+    "annotated-doc",
+    "annotated-types",
+    "anyio",
+    "argon2-cffi",
+    "argon2-cffi-bindings",
+    "cffi",
+    "click",
+    "fastapi",
+    "greenlet",
+    "h11",
+    "idna",
+    "opentelemetry-api",
+    "pip",
+    "psycopg",
+    "psycopg-binary",
+    "pwdlib",
+    "pycparser",
+    "pydantic",
+    "pydantic_core",
+    "sqlalchemy",
+    "starlette",
+    "typing-inspection",
+    "typing_extensions",
+    "uvicorn"
+  ],
+  "test_only_packages": [],
+  "test_files": []
+}

@@ -1,0 +1,9 @@
+services:
+  db:
+    volumes: !reset []
+    tmpfs:
+      - /var/lib/postgresql/data
+  api:
+    image: quote-s11-release:local
+    ports: !override
+      - "127.0.0.1::8000"

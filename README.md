@@ -127,6 +127,8 @@ python -m pytest -q
 GitHub Actions запускает тесты при push и pull request.
 Конфигурация: [.github/workflows/ci.yml](.github/workflows/ci.yml).
 
+[Проверка состава, SCA, SBOM и сканирование образа (S11)](docs/evidence/s11/README.md).
+
 Для коммита `8bea5cf` прошли 18 тестов. Сохранены
 [отчет](docs/evidence/ci/8bea5cf/test-results.xml)
 и [полный SHA](docs/evidence/ci/8bea5cf/checked-commit.txt).
