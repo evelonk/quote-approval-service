@@ -56,7 +56,20 @@ QAS_BASE_URL="http://$endpoint" python3 scripts/smoke_core.py
 
 Ожидается сообщение `Both HTTP scenarios passed`. [Фактический HTTP-прогон](release/smoke.txt).
 
-После публикации GitHub Actions выполняет сборку, проверку границы рабочего образа, сбор отчётов SCA, SBOM и image scan и сохраняет их как `component-evidence`. На этой версии команды сканирования выполнены локально. Статус удалённого CI будет известен после публикации.
+## Удалённый прогон GitHub Actions
+
+GitHub Actions успешно завершил тесты, сборку, проверку состава рабочего
+образа и сбор отчётов S11 на коммите `028d11b6ba947e84989a57b19fe998d0979519f2`.
+[Прогон 47640454083](https://github.com/evelonk/quote-approval-service/actions/runs/47640454083).
+
+В артефакте `component-evidence` сохранены SCA, CycloneDX SBOM и результат
+сканирования образа. SHA в `checked-commit.txt` совпал с коммитом прогона.
+В `image-id.txt` указан образ `sha256:9d4531e0f817b1aee92828f3c5768084fde801c072be19565559f4abd6c7242f` для `linux/amd64`.
+SHA-256 скачанного архива совпал с метаданными GitHub.
+[Артефакт component-evidence](https://github.com/evelonk/quote-approval-service/actions/runs/47640454083/artifacts/15983578965).
+
+Отчёты в каталогах `baseline/` и `release/` описывают локальные образы
+ARM64. Ссылка на артефакт Actions ведёт к отчётам для образа AMD64.
 
 ## § 5.2 — дополнительная проверка
 
