@@ -14,7 +14,9 @@ services:
       timeout: 3s
       retries: 30
   tests:
-    build: .
+    build:
+      context: .
+      target: tests
     user: "${LOCAL_UID:?Set LOCAL_UID}:${LOCAL_GID:?Set LOCAL_GID}"
     environment:
       CORE_TEST_DATABASE_URL: postgresql+psycopg://core_test:local-test-only-password@db:5432/core_tests

@@ -10,7 +10,7 @@ permissions:
 jobs:
   tests:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
 
     services:
       postgres:
@@ -44,6 +44,25 @@ jobs:
 
       - name: Build Docker image
         run: docker build -t quote-approval-service:${{ github.sha }} .
+
+      - name: Check runtime image package boundary
+        run: |
+          mkdir -p component-evidence
+          docker run --rm --network none -i quote-approval-service:${{ github.sha }} \
+            python - < scripts/check_runtime_image.py > component-evidence/runtime-package-check.json
+
+      - name: Collect SCA, SBOM and image scan
+        run: |
+          sh scripts/collect_component_evidence.sh quote-approval-service:${{ github.sha }} \
+            "${{ github.sha }}" component-evidence
+
+      - name: Save component evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: component-evidence
+          path: component-evidence/
+          if-no-files-found: ignore
 
       - name: Verify PostgreSQL test coverage
         run: python scripts/check_core_results.py test-results.xml
