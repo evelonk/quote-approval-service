@@ -25,6 +25,12 @@ def create_app(database_url=None):
     app = FastAPI(title="Quote Approval Service", version="0.2.0", lifespan=lifespan)
     basic = HTTPBasic()
 
+    @app.middleware("http")
+    async def prevent_mime_sniffing(request, call_next):
+        response = await call_next(request)
+        response.headers["X-Content-Type-Options"] = "nosniff"
+        return response
+
     def get_session():
         with Session(engine) as session:
             yield session

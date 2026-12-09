@@ -1,0 +1,32 @@
+Found Java version 17.0.21.1
+Available memory: 7836 MB
+Using JVM args: -Xmx1959m
+503 [main] INFO  org.parosproxy.paros.Constant - Copying default configuration to /home/zap/.ZAP/config.xml
+612 [main] INFO  org.parosproxy.paros.Constant - Creating directory /home/zap/.ZAP/session
+612 [main] INFO  org.parosproxy.paros.Constant - Creating directory /home/zap/.ZAP/dirbuster
+612 [main] INFO  org.parosproxy.paros.Constant - Creating directory /home/zap/.ZAP/fuzzers
+615 [main] INFO  org.parosproxy.paros.Constant - Creating directory /home/zap/.ZAP/plugin
+Dec 06, 2026 11:39:53 AM java.util.prefs.FileSystemPreferences$1 run
+INFO: Created user preferences directory.
+Job requestor set url = http://api:8000/health
+Job requestor set method = GET
+Job requestor set responseCode = 200
+Job requestor set headers = [Authorization: Basic [redacted]]
+Job requestor set url = http://api:8000/catalog
+Job requestor set method = GET
+Job requestor set responseCode = 200
+Job requestor set headers = [Authorization: Basic [redacted]]
+Job passiveScan-wait set maxDuration = 2
+Job report set template = traditional-json
+Job report set reportDir = /zap/wrk
+Job report set reportFile = report.json
+Job requestor started
+Job requestor requesting URL http://api:8000/health
+Job requestor requesting URL http://api:8000/catalog
+Job requestor finished, time taken: 00:00:00
+Job passiveScan-wait started
+Job passiveScan-wait finished, time taken: 00:00:03
+Job report started
+Job report generated report /zap/wrk/report.json
+Job report finished, time taken: 00:00:00
+Automation plan succeeded!

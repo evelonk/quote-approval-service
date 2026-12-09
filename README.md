@@ -159,3 +159,5 @@ GitHub Actions запускает тесты при push и pull request.
 - [S06: подтверждение защиты серверных полей черновика](docs/s06-data-validation.md).
 - [Вклад участников](CONTRIBUTIONS.md).
 - [Использование ИИ и проверка человеком](AI_USAGE.md).
+
+[S12. Пассивная проверка API, роли и результаты повторного прогона](docs/evidence/s12/README.md).

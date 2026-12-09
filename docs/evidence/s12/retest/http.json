@@ -1,0 +1,107 @@
+[
+  {
+    "role": "anonymous",
+    "route": "health",
+    "status": 200,
+    "headers": {
+      "date": "Sun, 06 Dec 2026 11:39:33 GMT",
+      "server": "uvicorn",
+      "content-length": "15",
+      "content-type": "application/json",
+      "x-content-type-options": "nosniff",
+      "Connection": "close"
+    }
+  },
+  {
+    "role": "anonymous",
+    "route": "catalog",
+    "status": 401,
+    "headers": {
+      "date": "Sun, 06 Dec 2026 11:39:33 GMT",
+      "server": "uvicorn",
+      "www-authenticate": "Basic",
+      "content-length": "30",
+      "content-type": "application/json",
+      "x-content-type-options": "nosniff",
+      "Connection": "close"
+    }
+  },
+  {
+    "role": "manager1",
+    "route": "health",
+    "status": 200,
+    "headers": {
+      "date": "Sun, 06 Dec 2026 11:39:33 GMT",
+      "server": "uvicorn",
+      "content-length": "15",
+      "content-type": "application/json",
+      "x-content-type-options": "nosniff",
+      "Connection": "close"
+    }
+  },
+  {
+    "role": "manager1",
+    "route": "catalog",
+    "status": 200,
+    "headers": {
+      "date": "Sun, 06 Dec 2026 11:39:33 GMT",
+      "server": "uvicorn",
+      "content-length": "91",
+      "content-type": "application/json",
+      "x-content-type-options": "nosniff",
+      "Connection": "close"
+    }
+  },
+  {
+    "role": "lead",
+    "route": "health",
+    "status": 200,
+    "headers": {
+      "date": "Sun, 06 Dec 2026 11:39:33 GMT",
+      "server": "uvicorn",
+      "content-length": "15",
+      "content-type": "application/json",
+      "x-content-type-options": "nosniff",
+      "Connection": "close"
+    }
+  },
+  {
+    "role": "lead",
+    "route": "catalog",
+    "status": 200,
+    "headers": {
+      "date": "Sun, 06 Dec 2026 11:39:33 GMT",
+      "server": "uvicorn",
+      "content-length": "91",
+      "content-type": "application/json",
+      "x-content-type-options": "nosniff",
+      "Connection": "close"
+    }
+  },
+  {
+    "role": "client",
+    "route": "health",
+    "status": 200,
+    "headers": {
+      "date": "Sun, 06 Dec 2026 11:39:33 GMT",
+      "server": "uvicorn",
+      "content-length": "15",
+      "content-type": "application/json",
+      "x-content-type-options": "nosniff",
+      "Connection": "close"
+    }
+  },
+  {
+    "role": "client",
+    "route": "catalog",
+    "status": 403,
+    "headers": {
+      "date": "Sun, 06 Dec 2026 11:39:33 GMT",
+      "server": "uvicorn",
+      "content-length": "43",
+      "content-type": "application/json",
+      "x-content-type-options": "nosniff",
+      "Connection": "close"
+    }
+  }
+]

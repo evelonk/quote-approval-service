@@ -1,0 +1,11 @@
+services:
+  db:
+    volumes: !reset []
+    tmpfs:
+      - /var/lib/postgresql/data
+  api:
+    image: ${M3_IMAGE:?}
+    ports: !reset []
+networks:
+  default:
+    internal: true
