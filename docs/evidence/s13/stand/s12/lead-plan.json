@@ -1,0 +1,56 @@
+{
+  "env": {
+    "contexts": [
+      {
+        "name": "s12",
+        "urls": [
+          "http://api:8000"
+        ],
+        "includePaths": [
+          "http://api:8000/(health|catalog)"
+        ]
+      }
+    ],
+    "parameters": {
+      "failOnError": true,
+      "progressToStdout": true
+    }
+  },
+  "jobs": [
+    {
+      "type": "requestor",
+      "requests": [
+        {
+          "url": "http://api:8000/health",
+          "method": "GET",
+          "responseCode": 200,
+          "headers": [
+            "Authorization: Basic <temporary-token>"
+          ]
+        },
+        {
+          "url": "http://api:8000/catalog",
+          "method": "GET",
+          "responseCode": 200,
+          "headers": [
+            "Authorization: Basic <temporary-token>"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "passiveScan-wait",
+      "parameters": {
+        "maxDuration": 2
+      }
+    },
+    {
+      "type": "report",
+      "parameters": {
+        "template": "traditional-json",
+        "reportDir": "/zap/wrk",
+        "reportFile": "report.json"
+      }
+    }
+  ]
+}

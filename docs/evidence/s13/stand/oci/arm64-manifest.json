@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "mediaType": "application/vnd.oci.image.manifest.v1+json",
+  "config": {
+    "mediaType": "application/vnd.oci.image.config.v1+json",
+    "digest": "sha256:844f5d4ff276908a6400668c12f83b223cd3a0f8673294174902be3fe209611b",
+    "size": 7469
+  },
+  "layers": [
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6",
+      "size": 30198034
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:b37b16754da2430b6225ca41d206fdf4b06d72f378fa321a86dc20ee5823f6d8",
+      "size": 1269932
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106",
+      "size": 12058926
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:226fb6b313b12ce882faf519cb42d6e89f8063b552103e61753eb9573b63fd13",
+      "size": 248
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:4157fec206600f1e134350fb35ace35af1e96fc4a1f4f659239ea313648f30b8",
+      "size": 91
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:f7b2705f72d1a69ac069209060932078e58434b46e15ee19777a8fb6ef407c89",
+      "size": 607
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:63996761292456464a96384d0494e13480e8910d7157682dd89280d78e060d87",
+      "size": 20764672
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:9428ee949c09cf2664c87286926bb53ac10dcdc3e4d83a2131a809d7148dbb36",
+      "size": 3304
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:dd060f188e2ea4460aab3ac233ba70548b6527c8b4f6089e92628ef2a6d30fb0",
+      "size": 7033
+    }
+  ]
+}

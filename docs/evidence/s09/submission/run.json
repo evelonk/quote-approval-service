@@ -1,0 +1,20 @@
+{
+  "commit": "c4bd88174afc4d46b2ae43e55bf5acfb262a0f01",
+  "started_at": "2026-12-11T10:13:21.835431+00:00",
+  "commits": 36,
+  "python_files": 18,
+  "results": {
+    "gitleaks-dir": {
+      "exit_code": 1,
+      "count": 10
+    },
+    "gitleaks-git": {
+      "exit_code": 1,
+      "count": 10
+    },
+    "semgrep": {
+      "exit_code": 1,
+      "count": 4
+    }
+  }
+}

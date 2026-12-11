@@ -1,0 +1,22 @@
+Git candidate: f33ff41ad5843f4e8e8a9f50a5bfdbc3538fdd01
+Historical S12 source files: 13 different: []
+Historical S11 removed packages: ['certifi', 'httpcore', 'httpx', 'iniconfig', 'packaging', 'pluggy', 'pygments', 'pytest']
+Historical S11 image ID: sha256:d4b7dd65627726deffa16964125a8b47fccd9924d26516e203e97f058acb4b59
+Historical S12 image ID: sha256:8bf53ca6f8a7eafd74ef7db84ff5d07858e8a9e165df2f0774919a5440097ff7
+CI image ID: sha256:935f66cc00ac7410f2b1fa91ff25bdfae833ef8a7640faf8e6f295fa5db839b9
+Historical S11 image == S12 image: False
+CI image == historical S12 image: False
+Historical S11 SBOM == S12 runtime == CI SBOM == CI runtime (names): True
+Candidate source SHA matches S11 and S12: True
+Candidate S12 source files: 13 different: []
+Candidate S11 image ID: sha256:52e2efba9e93e8e6989731194aa589395551952d33b61f79f45caef1036da59d
+Candidate S12 image ID: sha256:52e2efba9e93e8e6989731194aa589395551952d33b61f79f45caef1036da59d
+Candidate S11 image == S12 image: True
+S12 image ID matches saved OCI index: True
+OCI index points to saved ARM64 manifest: True
+OCI manifest, saved config and Trivy config ID match: True
+Candidate SBOM / runtime Python packages: 24 / 24
+Candidate SBOM == S11 runtime == S12 runtime (names): True
+Removed packages present in candidate S12 runtime: []
+Candidate test files: []
+Candidate S12 smoke: Both HTTP scenarios passed; duplicate decisions and foreign access rejected.

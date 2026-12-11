@@ -1,0 +1,62 @@
+{
+  "commit": "f33ff41ad5843f4e8e8a9f50a5bfdbc3538fdd01",
+  "tree": "de238ca6f36930c22d58b36b5ee03aecf2cbe83e",
+  "shallow": false,
+  "history_commit_count": 32,
+  "clean_before_scan": true,
+  "cwd": "/private/tmp/ek3-s09-f33ff41",
+  "files": [
+    "app/__init__.py",
+    "app/database.py",
+    "app/init_db.py",
+    "app/main.py",
+    "app/models.py",
+    "app/schemas.py",
+    "app/security.py",
+    "app/workflow.py",
+    "scripts/check_core_results.py",
+    "scripts/check_runtime_image.py",
+    "scripts/run_s12.py",
+    "scripts/smoke_core.py",
+    "tests/conftest.py",
+    "tests/test_api.py",
+    "tests/test_concurrency.py",
+    "tests/test_core_review.py",
+    "tests/test_workflow.py"
+  ],
+  "config_sha256": {
+    "gitleaks.toml": "8875ce4ff0db1a5f2946b36f9d186d7952943fba9dc8b473b81d808105e5bd92",
+    "python-rules.yml": "de5bc79d074c3b4146338a0bf95830406f169bd91ac590a2f1ef111f162e23f5"
+  },
+  "versions": {
+    "semgrep": "1.185.0",
+    "gitleaks": "8.30.1"
+  },
+  "runs": [
+    {
+      "command": "/private/tmp/ek3-s09-tools/gitleaks dir . --config docs/evidence/s09/config/gitleaks.toml --redact=100 --ignore-gitleaks-allow --no-banner --no-color --report-format json --report-path /private/tmp/ek3-s09-tools/reports/gitleaks-dir.json",
+      "started_utc": "2026-12-11T10:03:00.453802+00:00",
+      "finished_utc": "2026-12-11T10:03:01.029152+00:00",
+      "exit_code": 1,
+      "report": "gitleaks-dir.json",
+      "log": "gitleaks-dir.log"
+    },
+    {
+      "command": "/private/tmp/ek3-s09-tools/gitleaks git . --log-opts=f33ff41ad5843f4e8e8a9f50a5bfdbc3538fdd01 --config docs/evidence/s09/config/gitleaks.toml --redact=100 --ignore-gitleaks-allow --no-banner --no-color --report-format json --report-path /private/tmp/ek3-s09-tools/reports/gitleaks-git.json",
+      "started_utc": "2026-12-11T10:03:01.029230+00:00",
+      "finished_utc": "2026-12-11T10:03:01.795616+00:00",
+      "exit_code": 1,
+      "report": "gitleaks-git.json",
+      "log": "gitleaks-git.log"
+    },
+    {
+      "command": "/private/tmp/ek3-s09-tools/semgrep-env/bin/semgrep scan --oss-only --config docs/evidence/s09/config/python-rules.yml --metrics off --disable-version-check --no-secrets-validation --no-rewrite-rule-ids --strict --error --json --output /private/tmp/ek3-s09-tools/reports/semgrep.json app/__init__.py app/database.py app/init_db.py app/main.py app/models.py app/schemas.py app/security.py app/workflow.py scripts/check_core_results.py scripts/check_runtime_image.py scripts/run_s12.py scripts/smoke_core.py tests/conftest.py tests/test_api.py tests/test_concurrency.py tests/test_core_review.py tests/test_workflow.py",
+      "started_utc": "2026-12-11T10:03:01.795724+00:00",
+      "finished_utc": "2026-12-11T10:03:04.909399+00:00",
+      "exit_code": 1,
+      "report": "semgrep.json",
+      "log": "semgrep.log"
+    }
+  ],
+  "clean_after_scan": true
+}

@@ -1,0 +1,6 @@
+#5 [runtime 1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#11 exporting manifest sha256:1390251368752e03711c909bd9aa22e07bc341b5dddccec320799bab4662f02d done
+#11 exporting config sha256:844f5d4ff276908a6400668c12f83b223cd3a0f8673294174902be3fe209611b done
+#11 exporting attestation manifest sha256:b111d6aeed434b4869a509dac8b4a8c6b415157306329467830eeb3647d438ba 0.0s done
+#11 exporting manifest list sha256:52e2efba9e93e8e6989731194aa589395551952d33b61f79f45caef1036da59d done
+#11 naming to docker.io/library/qas-ek3:f33ff41 done
