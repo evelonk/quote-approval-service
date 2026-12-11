@@ -1,5 +1,7 @@
 # Quote Approval Service
 
+Материалы ЕК3 — [решение о выпуске](docs/release-decision.md), [индекс свидетельств](docs/evidence-index.md) и [реестр находок](docs/evidence/s09/findings.md).
+
 **Проверка ядра.** Для полного прогона запустите `sh scripts/verify_core.sh` при
 работающем Docker Desktop. Скрипт собирает образ, поднимает временную PostgreSQL
 и проверяет, что все тесты, включая конкурентные, выполнены без пропусков.
